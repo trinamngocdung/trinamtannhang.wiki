@@ -1,12 +1,14 @@
 Tình trạng nám da là dấu hiệu hết sức bình thường, bất cứ ai cũng có thể gặp phải vấn đề này, đặc biệt là các chị em phụ nữ trong độ tuổi từ 30 trở lên. Vậy nguyên nhân nào khiến da mặt ngày càng xuất hiện nhiều vết thâm nám? Hãy cùng chúng tôi tìm hiểu kỹ các nguyên nhân gây ra nám và lựa chọn những cách trị nám lâu năm đúng cách, phù hợp với làn da để có kết quả tốt nhất.
 ## Nguyên nhân gây ra tình trạng nám da lâu năm
-![nguyen nhan gay ra tinh trang nam da lau nam](http://thammyvienngocdung.com/media/upload/images/icon/nam-da01.jpg)
 Có nhiều nguyên nhân gây ra tình trạng nám da lâu năm ở mỗi người. Một trong những nguyên nhân phổ biến nhất là do:
 - Quá trình thay đổi nội tiết tố trong cơ thể nữ giới: Trong những giai đoạn mang thai, chu kỳ đèn đỏ, tiền mãn kinh,…cơ thể chị em phụ nữ thường có sự thay đổi, gây rối loạn nội tiết tố, rối loạn chức năng của tuyến yên khiến nhiều chị em bị nám da.
 - Do tuổi tác: Nhiều người thường bị nám da khi bắt đầu bước sang tuổi 30 bởi đây là lúc làn da bắt đầu lão hóa, yếu nên dễ bị ảnh hưởng bởi các tác nhân bên trong lẫn bên ngoài cơ thể. Tuy nhiên, bạn vẫn có thể bị nám da bất cứ lúc nào, kể cả khi bạn mới 18 tuổi nếu bạn không biết cách chăm sóc làn da mỗi ngày.
 - Tiếp xúc với ánh nắng mặt trời thường xuyên: Khi làn da bị ánh nắng mặt trời rọi khiến da bị thâm sạm, cháy nắng,...Tình trạng này nếu cứ tiếp tục kéo dài, lâu ngày làn da không chỉ bị nám mà còn xuất hiện nếp nhăn, lão hóa sớm.
 - Lạm dụng mỹ phẩm dưỡng da: Sử dụng các dòng mỹ phẩm kém chất lượng, không rõ nguồn gốc, chứa các chất độc hại là nguyên nhân hàng đầu khiến làn da bị bào mòn, yếu dần, ngày càng xuất hiện nhiều vết nám lâu năm mất thẩm mỹ.
 - Thói quen sinh hoạt, ăn uống hàng ngày tưởng chừng như vô hại nhưng chúng cũng đóng một vai trò quan trọng đối với làn da. Cơ thể không được chăm sóc đúng cách, ăn uống thiếu chất cũng làm cho da xuất hiện nám.
+
+Xem thêm : [Hot với 12 cách tạo mặt nạ trị nám vừa hiệu quả và tiết kiệm chi phí](https://github.com/trinamngocdung/trinamtannhang/wiki/Hot-với-12-cách-tạo-mặt-nạ-trị-nám-vừa-hiệu-quả-và-tiết-kiệm-chi-phí)
+
 ## Cách trị nám lâu năm an toàn, hiệu quả
 ![dieu tri nam an toan hieu qua](http://nangmuislinehq.com/wp-content/uploads/2017/03/dieu-tri-nam-het-bao-nhieu-tien-10.jpg)
 Thay vì chi trả một khoản tiền lớn để mua các dòng mỹ phẩm, thuốc bôi ngoài da trị nám vừa không đạt được hiệu quả vừa làm tổn thương, khiến da nhanh lão hóa hơn thì bạn nên thử áp dụng qua các cách trị nám lâu năm bằng nguyên liệu từ thiên nhiên với những loại mặt nạ sau:
@@ -27,4 +29,5 @@ Bên cạnh áp dụng các phương pháp trị nám lâu năm, để bảo v�
 Đối với những vết thâm nám lâu năm, không thể tự mình điều trị bằng các phương pháp từ thiên nhiên thì bạn nên tìm đến dịch vụ điều trị nám bằng công nghệ thẩm mỹ được thực hiện tại hệ thống thẩm mỹ viện uy tín, chuyên nghiệp.
 Áp dụng các cách trị nám lâu năm đúng cách không chỉ giúp bạn giải quyết tình trạng thâm nam hiệu quả mà còn nhanh chóng lấy lại làn da trắng đẹp không tì vết. Hy vọng, sau khi áp dụng những cách trên sẽ giúp bạn hài lòng với kết quả của làn da.
 
+Tham khảo : [Địa chỉ thẩm mỹ viện điều trị nám tốt nhất hiện nay 2018](https://github.com/trinamngocdung/trinamtannhang/wiki/Địa-chỉ-thẩm-mỹ-viện-điều-trị-nám-tốt-nhất-hiện-nay-2018)
  
