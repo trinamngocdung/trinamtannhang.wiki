@@ -44,7 +44,7 @@ Dòng sóng laser xuyên qua da, len lỏi từng lớp biểu bì vào sâu l�
 Tham khảo : [Đột phá trị nám hiệu quả bằng công nghệ Laser Toning 2018](https://github.com/trinamngocdung/trinamtannhang/wiki/Đột-phá-trị-nám-hiệu-quả-bằng-công-nghệ-Laser-Toning-2018)
 
 ## Địa chỉ thẩm mỹ viện điều trị nám tốt nhất hiện nay 2018
-Mặt nạ trị nám sẽ mang lại hiệu quả tích cực cho bạn tuy nhiên chúng cần có thời gian và quá trình kiên trì lâu dài để da có thể phục hồi như ban đầu. Ngoài mặt nạ trị nám ra thì hiện nay trên thị trường có rất nhiều công nghệ có thể giúp bạn trị triệt để nám da và nổi bật nhất có thể kể đến công nghệ Laser Toning mới nhất.
+Mặt nạ trị nám sẽ mang lại hiệu quả tích cực cho bạn tuy nhiên chúng cần có thời gian và quá trình kiên trì lâu dài để da có thể phục hồi như ban đầu. Ngoài mặt nạ trị nám ra thì hiện nay trên thị trường có rất nhiều công nghệ có thể giúp bạn trị triệt để nám da,trong đó nổi bật nhất có thể kể đến công nghệ Laser Toning mới nhất.
 
 Lựa chọn thẩm mỹ viện cung cấp các dịch vụ điều trị nám có thương hiệu, chuyên nghiệp, uy tín và được khách hàng tin tưởng chọn lựa giúp bạn an tâm điều trị thâm nám hiệu quả nhanh chóng, tránh “tiền mất tật mang”.
 Các địa chỉ thẩm mỹ viện điều trị nám tốt nhất hiện nay, bạn có thể tìm hiểu và tham khảo qua:
