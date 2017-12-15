@@ -1,4 +1,5 @@
-Tình trạng nám da có thể điều trị nhanh chóng nhờ mặt nạ đắp mặt chăm sóc da hàng ngày. Nếu bạn đã từng thử áp dụng nhiều mỹ phẩm, kem trị nám nhưng không đạt được hiệu quả như mong muốn thì hãy cùng chúng tôi tham khảo qua các cách tạo mặt nạ trị nám vừa tiết kiệm chi phí, dễ áp dụng cho mọi loại da khác nhau mà còn đem lại hiệu quả nhanh chóng.
+Tình trạng nám da có thể điều trị nhanh chóng nhờ mặt nạ đắp mặt chăm sóc da hàng ngày. Nếu bạn đã từng thử áp dụng nhiều mỹ phẩm, kem trị nám nhưng không đạt được hiệu quả như mong muốn thì hãy cùng chúng tôi tham khảo qua các cách tạo mặt nạ trị nám vừa tiết kiệm chi phí, dễ áp dụng cho mọi loại da khác nhau mà còn đem lại hiệu quả nhanh chóng. Không những vậy mặt nạ trị nám còn bổ sung thêm nhiều dưỡng chất cho làn da của bạn,chính vì vậy nên sau quá trình trị nám thành công thì bạn còn sở hữu thêm một một làn da trắng sáng mịn màn.
+
 
 ## Cách tạo những loại mặt nạ trị nám an toàn, phù hợp với làn da
 
@@ -43,6 +44,7 @@ Dòng sóng laser xuyên qua da, len lỏi từng lớp biểu bì vào sâu l�
 Tham khảo : [Đột phá trị nám hiệu quả bằng công nghệ Laser Toning 2018](https://github.com/trinamngocdung/trinamtannhang/wiki/Đột-phá-trị-nám-hiệu-quả-bằng-công-nghệ-Laser-Toning-2018)
 
 ## Địa chỉ thẩm mỹ viện điều trị nám tốt nhất hiện nay 2018
+Mặt nạ trị nám sẽ mang lại hiệu quả tích cực cho bạn tuy nhiên chúng cần có thời gian và quá trình kiên trì lâu dài để da có thể phục hồi như ban đầu. Ngoài mặt nạ trị nám ra thì hiện nay trên thị trường có rất nhiều công nghệ có thể giúp bạn trị triệt để nám da và nổi bật nhất có thể kể đến công nghệ Laser Toning mới nhất.
 
 Lựa chọn thẩm mỹ viện cung cấp các dịch vụ điều trị nám có thương hiệu, chuyên nghiệp, uy tín và được khách hàng tin tưởng chọn lựa giúp bạn an tâm điều trị thâm nám hiệu quả nhanh chóng, tránh “tiền mất tật mang”.
 Các địa chỉ thẩm mỹ viện điều trị nám tốt nhất hiện nay, bạn có thể tìm hiểu và tham khảo qua:
