@@ -11,23 +11,23 @@ Mặt nạ trị nám từ các nguyên liệu thiên nhiên, đảm bảo an to
 
 ![mat na tra xanh](https://lamdeplanda.vn/wp-content/uploads/2016/11/tri-tang-nhang-tai-tham-vien-ngoc-dung-co-tot-khong-4-1.jpg)
 
-**Mặt nạ thuốc bắc trị nám:** Nguyên liệu làm mặt nạ thuốc bắc điều trị nám gồm: 15 g Sơn chi từ, 15 g Bạch tật lê và 2 muỗng giấm táo. Bạn nghiền mịn Sơn chi tử và Bạch tật lê rồi thêm giấm táo vào, trộn đều để các nguyên liệu đồng nhất với nhau. Đắp 2 - 3 lớp mặt nạ thuốc bắc lên chỗ da bị nám, tàn nhang. Đắp mặt 20 phút rồi vệ sinh lại da mặt bằng nước lạnh.
+**Mặt nạ thuốc bắc trị nám:** Nguyên liệu làm mặt nạ thuốc bắc trị nám gồm: 15 g Sơn chi từ, 15 g Bạch tật lê và 2 muỗng giấm táo. Bạn nghiền mịn Sơn chi tử và Bạch tật lê rồi thêm giấm táo vào, trộn đều để các nguyên liệu đồng nhất với nhau. Đắp 2 - 3 lớp mặt nạ thuốc bắc lên chỗ da bị nám, tàn nhang. Đắp mặt 20 phút rồi vệ sinh lại da mặt bằng nước lạnh.
 
-**Mặt nạ trị nám từ nghệ:** Trộn 5 muỗng bột nghệ với sữa tươi không đường tạo thành hỗn hợp nhão, sánh mịn. Bạn bôi đều hỗn hợp này lên vùng da bị nám. Để mặt nạ khô 20 phút rồi mới rửa lại mặt thật sạch.
+**Mặt nạ trị nám từ nghệ:** Trộn 5 muỗng bột nghệ với sữa tươi không đường tạo thành hỗn hợp nhão, sánh mịn. Bạn bôi đều hỗn hợp này lên vùng da bị nám. Để mặt nạ khô 20 phút rồi mới rửa lại mặt thật sạch. Phương pháp mặt nạ trị nám từ nghệ bạn thực hiện 3 lần trong tuần nhé.
 
-**Mặt nạ chuối trị nám:** Xay nhuyễn 1 trái chuối chín rồi đổ ra chén, thêm 1 muỗng dầu ô liu rồi trộn đều các nguyên liệu với nhau. Bôi đều mặt nạ này lên toàn bộ vùng da bị nám. Đắp mặt nạ thư giãn khoảng 25 - 30 phút rồi vệ sinh lại mặt thật sạch.
+**Mặt nạ chuối trị nám:** Xay nhuyễn 1 trái chuối chín rồi đổ ra chén, thêm 1 muỗng dầu ô liu rồi trộn đều các nguyên liệu với nhau. Bôi đều mặt nạ chuối trị nám này lên toàn bộ vùng da bị nám. Đắp mặt nạ thư giãn khoảng 25 - 30 phút rồi vệ sinh lại mặt thật sạch.
 
-**Mặt nạ cám gạo trị nám:** Trộn đều 2 muỗng bột cám gạo với 1 muỗng mật ong. Thoa trực tiếp hỗn hợp này lên da mặt, để làn da thư giản 30 phút. Sau đó, rửa lại da mặt.
+**Mặt nạ cám gạo trị nám:** Trộn đều 2 muỗng bột cám gạo với 1 muỗng mật ong. Thoa trực tiếp hỗn hợp mặt nạ cám gạo trị nám này lên da mặt, để làn da thư giản 30 phút. Sau đó, rửa lại da mặt.
 
-**Mặt nạ sữa ong chúa trị nám:** Cho 1 muỗng sữa ong chúa vào chén, thêm 1 muỗng tinh bột nghệ. Trộn đều rồi thoa hỗn hợp này lên vết nám. Giữ nguyên 25 phút, sau đó, rửa lại mặt.
+**Mặt nạ sữa ong chúa trị nám:** Cho 1 muỗng sữa ong chúa vào chén, thêm 1 muỗng tinh bột nghệ. Trộn đều rồi thoa hỗn hợp mặt nạ sữa ong chúa trị nám này lên vết nám. Giữ nguyên 25 phút, sau đó, rửa lại mặt thật sạch.
 
-**Mặt nạ yến mạch trị nám:** Kết hợp 2 muỗng bột yến mạch với 1 muỗng mật ong và 1 muỗng sữa tươi không đường. Trộn đều các nguyên liệu với nhau rồi bôi đều lên toàn bộ vùng da mặt. Chờ mặt nạ khô trong vòng 20 phút. Cuối cùng, bạn rửa lại mặt bằng nước lạnh.
+**Mặt nạ yến mạch trị nám:** Kết hợp 2 muỗng bột yến mạch với 1 muỗng mật ong và 1 muỗng sữa tươi không đường. Trộn đều các nguyên liệu với nhau rồi bôi mặt nạ yến mạch trị nám lên toàn bộ vùng da mặt. Chờ mặt nạ khô trong vòng 20 phút. Cuối cùng, bạn rửa lại mặt bằng nước lạnh.
 
-**Mặt nạ trị nám bằng trứng gà:** Lấy 1 lòng đỏ trứng gà trộn đều với 1 muỗng nước cốt chanh. Thoa đều lên mặt, để nguyên 15 phút rồi rửa lại mặt.
+**Mặt nạ trị nám bằng trứng gà:** Lấy 1 lòng đỏ trứng gà trộn đều với 1 muỗng nước cốt chanh. Thoa đều lên mặt, để nguyên 15 phút rồi rửa lại mặt. Bạn sử dụng mặt nạ trị nám bằng trứng gà này 3 lần trong 1 tuần đều đặn.
 
-**Mặt nạ trị nám bằng khoai tây:** Với cách làm vô cùng đơn giản, bạn hấp chín 1 củ khoai tây rồi dầm khoai chín thật nhuyễn. Đắp trực tiếp khoai tây dầm lên da mặt bị nám. Để làn da thư giãn với mặt nạ khoai tây 20- 25 phút. Cuối cùng, vệ sinh lại da mặt thật sạch. Áp dụng mặt nạ khoai tây trị nám đều đặn 2- 3 lần/ tuần.
+**Mặt nạ trị nám bằng khoai tây:** Với cách làm vô cùng đơn giản, bạn hấp chín 1 củ khoai tây rồi dầm khoai chín thật nhuyễn. Đắp trực tiếp mặt nạ trị nám bằng khoai tây lên da mặt bị nám. Để làn da thư giãn với mặt nạ khoai tây 20- 25 phút. Cuối cùng, vệ sinh lại da mặt thật sạch. Áp dụng mặt nạ khoai tây trị nám đều đặn 2- 3 lần/ tuần.
 
-**Mặt nạ dầu gấc trị nám:** Hàng ngày, bạn chỉ cần thoa đều vài giọt dầu gấc lên vùng da bị nám. Để như vậy chừng 20 phút, sau đó, rửa lại mặt.
+**Mặt nạ dầu gấc trị nám:** Hàng ngày, bạn chỉ cần trị nám bằng cách thoa mặt nạ dầu gấc trị nám lên vùng da bị nám. Để như vậy chừng 20 phút, sau đó, rửa lại mặt.
 
 Áp dụng các loại mặt nạ trị nám đúng cách, phù hợp với tình trạng của làn da giúp bạn nhanh chóng đánh bay các vết thâm nám ra khỏi bề mặt da, cung cấp các dưỡng chất cho làn da chắc khỏe từ trong ra ngoài.
 
