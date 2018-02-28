@@ -38,7 +38,7 @@ Hotline: (0254)3.554.461 - 0939.060.752
 - Cần Thơ:
 Địa chỉ: 176 Trần Hưng Đạo, Phường: An Nghiệp, Quận: Ninh Kiều.
 Hotline: (0292)3.734.291 - 0939.060.753
-- Biên Hòa:                           
+- Biên Hòa:
 Địa chỉ: 74 Đường 30/4, Phường: Trung Dũng, TP. Biên Hòa, Đồng Nai.
 Hotline: (0251) 6.599.061 - 0939.060.751
 - Đà Nẵng:
